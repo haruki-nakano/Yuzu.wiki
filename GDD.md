@@ -37,7 +37,7 @@ No level in the game. But we can build characters up.
   * Tap a button on the game to use characters skill (this is not important feature)
   * Double finger swipe to zoom the map
 * Options
-  * Gravity sensor to adjust direction of the player (feel that it is complex for users. want to find a alternative)
+  * Gravity sensor to adjust direction of the player (feel that it is complex for users. want to find a alternative way)
 
 ### Classes/CCBs
 * Scenes
