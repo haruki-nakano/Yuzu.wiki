@@ -14,7 +14,10 @@ Each characters have difference in moving speed, visibility which means how long
 
 After the game play, player rate(rank) are calculated. 
 It can be the guide that to judge how strong the player is.
- 
+
+we get virtual money following game playing.
+Money is used to update or add character, skill, and so on.
+
 ### Level Design
 No level in the game. But we can build characters up.
 
