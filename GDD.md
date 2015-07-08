@@ -65,12 +65,11 @@ No level in the game. But we can build characters up.
 ### Week 2 (7/20 - 7/24/2015) - _finishing a playable build_
 * Prepare the lobby to matching
 * Sync 2 players moving
-* Implement simple shot and collision detaction
+* Implement simple shot and collision detection
 
 ### Week 3 (7/27 - 7/31/2015)
-* Finish and polish rewind implementation
-* Level design -- playtest often!!
-* Save user data -- how many bacon collected in each level
+* Add kind of shots (shots can be non-moving object like a trap bomb if network delay is terrible to judge the hit detection)
+* Put some items on the stage
 
 ### Week 4 (8/3 - 8/7/2015) - _finishing core gameplay_
 * Refine levels -- playtest even more often!!
