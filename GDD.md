@@ -3,7 +3,7 @@
 Defeat other player on the stage by hitting a shot.
 
 ### Gameplay Mechanics
-The game is 1on1 multi-play battle game. A player can move, shot, and killed by hitting the shot some times.
+The game is player vs player battle game. A player can move, shot, and killed by hitting the shot some times.
 The world contains players, stage obstacles and power up items.
 
 Each players can view the whole stage map though, they cannot check where objects(enemy, items, and so on) are.
