@@ -10,7 +10,7 @@ Each players can view the whole stage map though, they cannot check where object
 they can only check it near the player.
 
 A player choose the character before playing.
-Each characters have difference in moving speed, visibility which means how long they can view objects, kind of shot, and so on.
+Each characters have difference in moving speed, kind of shot, visibility which means how long they can view objects, and so on.
 
 After the game play, player rate(rank) are calculated. 
 It can be the guide that to judge how strong the player is.
