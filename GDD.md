@@ -48,11 +48,10 @@ No level in the game. But we can build characters up.
 * Nodes/Sprites
   * Entity (abstract superclass)
     * Player
-    * Bullet
   * WorldObject (abstract superclass)
     * Stage
     * Item
-
+    * Bullet
 
 ## MVP Milestones
 ### Week 1 (7/13 - 7/17/2015)
