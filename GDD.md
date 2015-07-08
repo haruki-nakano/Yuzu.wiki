@@ -21,7 +21,7 @@ No level in the game. But we can build characters up.
 * Swipe based controls
   * Swipe anywhere on the screen to move
   * Tap to shot
-  * Tap a button on the game to use characters skill (this is trivial feature)
+  * Tap a button on the game to use characters skill (this is not important feature)
 
 ### Classes/CCBs
 * Scenes
