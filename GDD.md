@@ -7,7 +7,7 @@ The game is 1on1 multi-play battle game. A player can move, shot, and killed by 
 The world contains players, stage obstacles and power up items.
 
 Each players can view the whole stage map though, they cannot check where objects(enemy, items, and so on) are.
-they can only check near the player.
+they can only check it near the player.
 
 A player choose the character before playing.
 Each characters have difference in moving speed, visibility which means how long they can view objects, kind of shot, and so on.
