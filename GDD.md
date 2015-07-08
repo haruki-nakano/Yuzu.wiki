@@ -48,7 +48,7 @@ No level in the game. But we can build characters up.
 * Nodes/Sprites
   * Entity (abstract superclass)
     * Player
-    * Shot
+    * Bullet
   * WorldObject (abstract superclass)
     * Stage
     * Item
