@@ -1,6 +1,6 @@
 ## Game Design
 ### Objective
-Defeat other player on the stage.  
+Defeat other player on the stage by hitting a shot.
 
 ### Gameplay Mechanics
 The game is 1on1 multi-play battle game. A player can move, shot, and killed by hitting the shot some times.
