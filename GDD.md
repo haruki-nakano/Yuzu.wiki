@@ -72,15 +72,17 @@ No level in the game. But we can build characters up.
 * Put some items on the stage
 
 ### Week 4 (8/3 - 8/7/2015) - _finishing core gameplay_
-* Refine levels -- playtest even more often!!
+* Refine images and animations
 * Refine control scheme
+* Improve network issues
 
 ### Week 5 (8/10 - 8/14/2015)
-* Level select scene
+* Add characters
+* Adjust the game balance
 * Determine what other polish is needed
 
 ### Week 6 (8/11 - 8/15/2014) - _finishing the polish_
-* Work on rewinding particle effects
+* Continue to refine animations, assets, and game balance
 * Integrate analytics
 * Screenshots
 * Write game description for App store
