@@ -11,6 +11,9 @@ they can only check near the player.
 
 A player choose the character before playing.
 Each characters have difference in moving speed, visibility which means how long they can view objects, kind of shot, and so on.
+
+After the game play, player rate(rank) are calculated. 
+It can be the guide that to judge how strong the player is.
  
 ### Level Design
 No level in the game. But we can build characters up.
