@@ -63,9 +63,9 @@ No level in the game. But we can build characters up.
 * Control scheme for player
 
 ### Week 2 (7/20 - 7/24/2015) - _finishing a playable build_
-* Implement keys and gates
-* Rewind implementation -- get started on this ASAP!!
-  * Start implementing objects immune to rewind
+* Prepare the lobby to matching
+* Sync 2 players moving
+* Implement simple shot and collision detaction
 
 ### Week 3 (7/27 - 7/31/2015)
 * Finish and polish rewind implementation
@@ -85,4 +85,3 @@ No level in the game. But we can build characters up.
 * Integrate analytics
 * Screenshots
 * Write game description for App store
-* Play around with Apportable to see if Android release is feasible
