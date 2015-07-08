@@ -7,40 +7,32 @@ The game is 1on1 multi-play battle game. A player can move, shot, and killed by 
 The world contains players, stage obstacles and power up items.
 
 ### Level Design
-
-
-Levels should be focused around a single puzzle that either introduces a new mechanic, tests the players recall of an old mechanic, or combines mechanics to create a more challenging experience.
-
-Since the controls rely on swipes and not a joystick like normal platformers, levels should be laid out horizontally. Levels should not force a player to backtrack. It is best to design levels so the player can flow through them without having to repeatedly stop.
-
+No level in the game. But we can build characters up.
 
 ## Technical
 ### Scenes
-* Main Menu (needs continue button to avoid level select when possible)
-* Level Select
+* Main Menu
+* Player Select
+* Matching
+* Stage Select (if it is random, stage select is not needed)
 * Gameplay
 
 ### Controls/Input
 * Swipe based controls
   * Swipe left/right to move left/right
-  * Swipe up to jump
-  * Tap to cancel movement
-  * When near ladder, swipe up/down to climb
-  * Tap and hold to rewind time
+  * Tap to shot
+  * Tap buttons to use characters skill
 
 ### Classes/CCBs
 * Scenes
   * Main Menu
-  * Level Select
+  * Stage Select
   * Gameplay
 * Nodes/Sprites
   * Entity (abstract superclass)
     * Player
-    * Enemy
   * WorldObject (abstract superclass)
-    * Bacon
-    * Keys
-    * Gates
+    * 
 
 
 ## MVP Milestones
