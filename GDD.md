@@ -23,7 +23,8 @@ No level in the game. But we can build characters up.
 
 ## Technical
 ### Scenes
-* Main Menu
+* Title
+* Settings (it is possible to merged into title scene)
 * Player Select
 * Matching
 * Stage Select (if it is random, stage select is not needed)
@@ -35,6 +36,8 @@ No level in the game. But we can build characters up.
   * Tap to shot
   * Tap a button on the game to use characters skill (this is not important feature)
   * Double finger swipe to zoom the map
+* Options
+  * Gravity sensor to adjust direction of the player (feel that it is complex for users. want to find a alternative)
 
 ### Classes/CCBs
 * Scenes
