@@ -41,8 +41,9 @@ No level in the game. But we can build characters up.
 
 ### Classes/CCBs
 * Scenes
-  * Main Menu
-  * Stage Select
+  * Title
+  * Settings
+  * Player/Stage Select
   * Gameplay
 * Nodes/Sprites
   * Entity (abstract superclass)
@@ -50,31 +51,32 @@ No level in the game. But we can build characters up.
     * Shot
   * WorldObject (abstract superclass)
     * Stage
+    * Item
 
 
 ## MVP Milestones
-### Week 1 (7/7 - 7/11/2014)
-* Implement title scene logic
+### Week 1 (7/13 - 7/17/2015)
+* Implement title scene without arts.
 * Build simple rectangle stage
-  * Collision check
+  * Wall collision check
 * A player can move around the stage
 * Control scheme for player
 
-### Week 2 (7/14 - 7/18/2014) - _finishing a playable build_
+### Week 2 (7/20 - 7/24/2015) - _finishing a playable build_
 * Implement keys and gates
 * Rewind implementation -- get started on this ASAP!!
   * Start implementing objects immune to rewind
 
-### Week 3 (7/21 - 7/25/2014)
+### Week 3 (7/27 - 7/31/2015)
 * Finish and polish rewind implementation
 * Level design -- playtest often!!
 * Save user data -- how many bacon collected in each level
 
-### Week 4 (7/28 - 8/1/2014) - _finishing core gameplay_
+### Week 4 (8/3 - 8/7/2015) - _finishing core gameplay_
 * Refine levels -- playtest even more often!!
 * Refine control scheme
 
-### Week 5 (8/4 - 8/8/2014)
+### Week 5 (8/10 - 8/14/2015)
 * Level select scene
 * Determine what other polish is needed
 
