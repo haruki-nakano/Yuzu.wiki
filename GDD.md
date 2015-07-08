@@ -6,6 +6,9 @@ Defeat other player on the stage.
 The game is 1on1 multi-play battle game. A player can move, shot, and killed by hitting the shot some times.
 The world contains players, stage obstacles and power up items.
 
+Each players can view the whole of stage map though, they cannot check where objects(enemy, items, and so on) are.
+they can only check near the player.
+
 ### Level Design
 No level in the game. But we can build characters up.
 
