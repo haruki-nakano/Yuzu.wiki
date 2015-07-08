@@ -6,7 +6,7 @@ Defeat other player on the stage.
 The game is 1on1 multi-play battle game. A player can move, shot, and killed by hitting the shot some times.
 The world contains players, stage obstacles and power up items.
 
-Each players can view the whole of stage map though, they cannot check where objects(enemy, items, and so on) are.
+Each players can view the whole stage map though, they cannot check where objects(enemy, items, and so on) are.
 they can only check near the player.
 
 A player choose the character before playing.
@@ -31,6 +31,7 @@ No level in the game. But we can build characters up.
   * Swipe anywhere on the screen to move
   * Tap to shot
   * Tap a button on the game to use characters skill (this is not important feature)
+  * Double finger swipe to zoom the map
 
 ### Classes/CCBs
 * Scenes
