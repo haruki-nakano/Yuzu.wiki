@@ -9,6 +9,9 @@ The world contains players, stage obstacles and power up items.
 Each players can view the whole of stage map though, they cannot check where objects(enemy, items, and so on) are.
 they can only check near the player.
 
+A player choose the character before playing.
+Each characters have difference in moving speed, visibility which means how long they can view objects, kind of shot, and so on.
+ 
 ### Level Design
 No level in the game. But we can build characters up.
 
