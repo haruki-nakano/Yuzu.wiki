@@ -31,18 +31,17 @@ No level in the game. But we can build characters up.
 * Nodes/Sprites
   * Entity (abstract superclass)
     * Player
+    * Shot
   * WorldObject (abstract superclass)
-    * 
+    * Stage
 
 
 ## MVP Milestones
 ### Week 1 (7/7 - 7/11/2014)
-* Implement platformer physics
-  * Add gravity to all entities/objects
-  * Entity movement
-    * Jump
-    * Climbing
-    * Resolve player/enemy death
+* Implement title scene logic
+* Build simple rectangle stage
+  * Collision check
+* A player can move around the stage
 * Control scheme for player
 
 ### Week 2 (7/14 - 7/18/2014) - _finishing a playable build_
