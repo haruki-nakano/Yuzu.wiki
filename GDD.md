@@ -9,6 +9,8 @@ The world contains players, stage obstacles and power up items.
 Control scheme is simple, swiping to move and tap to shot.
 If you swipe left, then character moves left. We can move any directions including diagonal direction.
 
+The angle of the gun follows the characters direction. If we move character to left, the gun turns left.
+
 Each players can view the whole stage map though, they cannot check where objects(enemy, items, and so on) are.
 they can only check it near the player.
 
