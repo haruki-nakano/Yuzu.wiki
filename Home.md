@@ -1,2 +1,2 @@
-* [[Game Design Document|GDD]] 
+* [[Game Design Document]] 
 * [[Reports]]
