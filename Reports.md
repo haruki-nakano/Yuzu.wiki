@@ -2,7 +2,11 @@
 
 ## 1. This week's plan
 
-  hoge
+* Implement title scene without arts.
+* Build simple rectangle stage
+  * Wall collision check
+* A player can move around the stage
+* Control scheme for a player
 
 ## 2.  Daily Review
 ###  Mon
