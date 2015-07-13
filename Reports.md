@@ -1,32 +1,76 @@
-1.  This week's plan
-    * asdfsgh
+# Weekly reports
 
-2.  Daily Review
-    2.1  Mon
-             Liked -
-             Learned -
-             Lacked -
-             Longed for -
-      2.2 Tue
-             Liked -
-             Learned -
-             Lacked -
-             Longed for -
-      2.3 Wed
-             Liked -
-             Learned -
-             Lacked -
-             Longed for -
-      2.4 Thu
-             Liked -
-             Learned -
-             Lacked -
-             Longed for -
-      2.5 Fri
-             Liked -
-             Learned -
-             Lacked -
-             Longed for -
+## 1. This week's plan
 
-3.  Week Review
-    Did you accomplish your goals for the week?  Why or why not?
+  hoge
+
+## 2.  Daily Review
+###  Mon
+
+     Liked
+      - something you really liked
+
+     Learned
+     - things you have learned
+
+     Lacked
+     things that you have been doing, but you think you could have done better
+
+     Longed for
+     something you desired or wished for
+### Tue
+
+     Liked
+      - something you really liked
+
+     Learned
+     - things you have learned
+
+     Lacked
+     things that you have been doing, but you think you could have done better
+
+     Longed for
+     something you desired or wished for
+###  Wed
+
+     Liked
+      - something you really liked
+
+     Learned
+     - things you have learned
+
+     Lacked
+     things that you have been doing, but you think you could have done better
+
+     Longed for
+     something you desired or wished for
+### Thu
+
+     Liked
+      - something you really liked
+
+     Learned
+     - things you have learned
+
+     Lacked
+     things that you have been doing, but you think you could have done better
+
+     Longed for
+     something you desired or wished for
+### Fri
+
+     Liked
+      - something you really liked
+
+     Learned
+     - things you have learned
+
+     Lacked
+     things that you have been doing, but you think you could have done better
+
+     Longed for
+     something you desired or wished for
+
+## 3. Week Review
+
+  Did you accomplish your goals for the week?  Why or why not?
