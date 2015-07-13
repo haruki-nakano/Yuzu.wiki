@@ -1,8 +1,8 @@
 1.  This week's plan
-(Milestone for the week)
+    * asdfsgh
 
 2.  Daily Review
-      2.1  Mon
+    2.1  Mon
              Liked -
              Learned -
              Lacked -
