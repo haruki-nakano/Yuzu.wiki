@@ -57,6 +57,9 @@ No level in the game. But we can build characters up.
     * Stage
     * Item
     * Bullet
+* NetworkUtils
+  * NetworkManager
+  * JSONPacker
 
 ## MVP Milestones
 ### Week 1 (7/13 - 7/17/2015)
