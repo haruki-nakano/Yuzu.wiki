@@ -12,7 +12,7 @@ The world has isometric tiled map like this.
 <img src="isometric-tiled-map.png" width="240px">
 <img src="isometric-tiled-map2.jpg" width="240px">
 
-A duck moves 4 directions by swipe. When you keep touching screen, it keeps moving to swipe direction.
+A duck moves vertical and horizontal direction by swipe. When you keep touching screen, it keeps moving to swipe direction.
 
 The world contains ducks, stage obstacles and power up items.
 
@@ -46,10 +46,9 @@ No level in the game. But we can build characters up.
 * Swipe based controls
   * Swipe anywhere on the screen to move.
   * Tap to shot
-  * Tap a button on the game to use characters skill (this is not important feature)
+* Not included in core game play
+  * Tap a button on the game to use characters skill 
   * Double finger swipe to zoom the map
-* Options
-  * Gravity sensor to adjust direction of the player (feel that it is complex for users. want to find a alternative way)
 
 ### Classes/CCBs
 * Scenes
