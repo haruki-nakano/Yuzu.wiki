@@ -1,0 +1,1 @@
+![](https://en.wikipedia.org/wiki/File:Rubber_duck_assisting_with_debugging.jpg)
