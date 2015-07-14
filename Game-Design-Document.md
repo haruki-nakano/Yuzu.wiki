@@ -12,14 +12,11 @@ The world has isometric tiled map like this.
 <img src="isometric-tiled-map.png" width="240px">
 <img src="isometric-tiled-map2.jpg" width="240px">
 
+A duck moves 4 directions by swipe. When you keep touching screen, it keeps moving to swipe direction.
 
-A player can move, shot, and killed by hitting the shot.
-The world contains players, stage obstacles and power up items.
+The world contains ducks, stage obstacles and power up items.
 
-Control scheme is simple, swiping to move and tap to shot.
-If you swipe left, then character moves left. We can move any directions including diagonal direction.
-
-The angle of the gun follows the characters direction. If we move character to left, the gun turns left.
+The angle of the water gun follows duck's direction. If they move to left, the gun turns left.
 
 Each players can view the whole stage map though, they cannot check where objects(enemy, items, and so on) are.
 they can only check it near the player.
