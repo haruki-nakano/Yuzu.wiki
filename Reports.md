@@ -1,4 +1,4 @@
-# Weekly reports
+# Reports
 
 ## 1. This week's plan
 
