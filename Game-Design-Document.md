@@ -1,6 +1,6 @@
 ## Rubber duck wars
-![](rubber-duck.jpg)
-![](rubber-duck2.jpg)
+<img src="rubber-duck.jpg" width="240px">
+<img src="rubber-duck2.jpg" width="240px">
 
 ### Objective
 Defeat other duck on the stage by hitting a water shot.
