@@ -15,7 +15,8 @@
      - Enjoyed long coding time!
 
      Learned
-     - How to convert angle to vector and vice versa. I learned cocos mathematical functions.
+     - How to convert angle to vector and vice versa.
+       I learned cocos mathematical functions.
        I can use atan() though, I thought that some young game students haven't know that yet.
 
      Lacked
