@@ -10,7 +10,7 @@ The game is player vs player battle game though the network.
 The world has isometric tiled map like this.
 
 <img src="isometric-tiled-map.png" width="240px">
-<img src="isometric-tiled-map2.png" width="240px">
+<img src="isometric-tiled-map2.jpg" width="240px">
 
 
 A player can move, shot, and killed by hitting the shot.
