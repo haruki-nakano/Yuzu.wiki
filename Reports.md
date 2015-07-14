@@ -12,16 +12,18 @@
 ###  Mon
 
      Liked
-      - something you really liked
+     - Enjoyed long coding time!
 
      Learned
-     - things you have learned
+     - How to convert angle to vector and vice versa. I learned cocos mathematical functions.
+       I can use atan() though, I thought that some young game students haven't know that yet.
 
      Lacked
-     things that you have been doing, but you think you could have done better
+     - Control scheme and game design.
+       I feel that I have to consider easier way to control a player or fix game design to make controls simple.
 
      Longed for
-     something you desired or wished for
+     Multiplay test to make sure that this game design is technically good or bad.
 ### Tue
 
      Liked
