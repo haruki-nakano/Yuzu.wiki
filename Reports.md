@@ -1,5 +1,3 @@
-# Reports
-
 ## 1. This week's plan
 
 * Implement title scene without arts.
