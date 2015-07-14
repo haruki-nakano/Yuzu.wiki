@@ -1,6 +1,9 @@
-## Game Design
+## Rubber duck wars
+![](rubber-duck.jpg)
+![](rubber-duck2.jpg)
+
 ### Objective
-Defeat other player on the stage by hitting a shot.
+Defeat other duck on the stage by hitting a water shot.
 
 ### Gameplay Mechanics
 The game is player vs player battle game. A player can move, shot, and killed by hitting the shot.
