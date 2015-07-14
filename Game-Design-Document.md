@@ -3,7 +3,7 @@
 <img src="rubber-duck2.jpg" width="240px">
 
 ### Objective
-Defeat other duck on the stage by hitting a water shot.
+Defeat other duck on the stage by a water gun.
 
 ### Gameplay Mechanics
 The game is player vs player battle game. A player can move, shot, and killed by hitting the shot.
