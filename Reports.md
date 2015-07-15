@@ -26,16 +26,20 @@
 ### Tue
 
      Liked
-      - something you really liked
+     - Ice cream and play outside. It helped me to relax.
+     - Came up with characters idea in today's lecture. Please see images in GameDesignDocument.
 
      Learned
-     - things you have learned
+     - git add -p (in our hotel meeting).
+     - Rubber duck debugging. I haven't heard this word.
+     - How to create tiled map in cocos2dx
+     - I thought that it's important to talk about my game to the other people. My idea became more clear.
 
      Lacked
-     things that you have been doing, but you think you could have done better
+     Thinking time about my game design was too long.
 
      Longed for
-     something you desired or wished for
+     assets
 ###  Wed
 
      Liked
