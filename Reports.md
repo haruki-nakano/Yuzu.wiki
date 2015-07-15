@@ -37,6 +37,7 @@
 
      Lacked
      Thinking time about my game design was too long.
+     I should create prototype as soon as possible.
 
      Longed for
      assets
