@@ -18,8 +18,7 @@ The world contains ducks, stage obstacles and power up items.
 
 The angle of the water gun follows duck's direction. If they move to left, the gun turns left.
 
-Each players can view the whole stage map though, they cannot check where objects(enemy, items, and so on) are.
-they can only check it near the player.
+Each players can only check a part of the stage since duck's eyesight is not good.
 
 A player choose the character before playing.
 Each characters have difference in moving speed, kind of shot, visibility which means how long they can view objects, and so on.
@@ -38,7 +37,6 @@ No level in the game. But we can build characters up.
 * Title
 * Settings (it is possible to merged into title scene)
 * Player Select
-* Matching
 * Stage Select (if it is random, stage select is not needed)
 * Gameplay
 
@@ -74,14 +72,14 @@ No level in the game. But we can build characters up.
   * Wall collision check
 * A player can move around the stage
 * Control scheme for player
+* Prepare the lobby to matching
 
 ### Week 2 (7/20 - 7/24/2015) - _finishing a playable build_
-* Prepare the lobby to matching
 * Sync 2 players moving
 * Implement simple shot and collision detection
 
 ### Week 3 (7/27 - 7/31/2015)
-* Add kind of shots (shots can be non-moving object like a trap bomb if network delay is terrible to judge the hit detection)
+* Prepare assets and add animations
 * Put some items on the stage
 
 ### Week 4 (8/3 - 8/7/2015) - _finishing core gameplay_
@@ -90,7 +88,7 @@ No level in the game. But we can build characters up.
 * Improve network issues
 
 ### Week 5 (8/10 - 8/14/2015)
-* Add characters
+* Add characters and shots
 * Adjust the game balance
 * Determine what other polish is needed
 
