@@ -87,12 +87,10 @@ No level in the game. But we can build characters up.
 * Refine control scheme
 * Improve network issues
 
-### Week 5 (8/10 - 8/14/2015)
+### Week 5 (8/10 - 8/14/2015) - _finishing the polish_
 * Add characters and shots
 * Adjust the game balance
 * Determine what other polish is needed
-
-### Week 6 (8/11 - 8/15/2014) - _finishing the polish_
 * Continue to refine animations, assets, and game balance
 * Integrate analytics
 * Screenshots
