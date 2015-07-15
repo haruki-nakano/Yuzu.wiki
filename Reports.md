@@ -44,16 +44,14 @@
 ###  Wed
 
      Liked
-      - something you really liked
+      - Network delay is improved by disable encryption and using UDP.
 
      Learned
-     - things you have learned
+     - How to use tiled map editor. Using custom property and object layer. 
 
      Lacked
-     things that you have been doing, but you think you could have done better
+     - Which tile size is better to play?
 
-     Longed for
-     something you desired or wished for
 ### Thu
 
      Liked
