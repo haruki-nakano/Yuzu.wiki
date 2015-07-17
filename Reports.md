@@ -70,16 +70,16 @@
 ### Fri
 
      Liked
-      - something you really liked
+     - It became close to MVP
 
      Learned
-     - things you have learned
+     - View and positions calculation. How to set player at center of the screen, how to scroll map to keep players position on the screen, what the relation between background map, player, bullet and stage.
 
      Lacked
-     things that you have been doing, but you think you could have done better
+     - Supporting multi resolutions.
 
      Longed for
-     something you desired or wished for
+     - Collision
 
 ## 3. Week Review
 
