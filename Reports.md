@@ -73,7 +73,10 @@
      - It became close to MVP
 
      Learned
-     - View and positions calculation. How to set player at center of the screen, how to scroll map to keep players position on the screen, what the relation between background map, player, bullet and stage.
+     - View and positions calculation.
+       How to set player at center of the screen,
+       how to scroll map to keep players position on the screen,
+       what the relation between background map, player, bullet and stage.
 
      Lacked
      - Supporting multi resolutions.
