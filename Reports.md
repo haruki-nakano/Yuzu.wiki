@@ -60,6 +60,7 @@
      Learned
      - I learned that the performance of iOS simulator is bad.
        I thought I should check performance issue on actual devices.
+     - I understood the importance of assets. I change temporary player images a little though, It became obviously better.
 
      Lacked
      - Better core battle idea
