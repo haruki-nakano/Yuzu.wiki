@@ -62,10 +62,10 @@
        I thought I should check performance issue on actual devices.
 
      Lacked
-     Better core battle idea
+     - Better core battle idea
 
      Longed for
-     I want to fix players moving speed to follow delta time. Current implementation adds constant value to their position on every frames.
+     - I want to fix players moving speed to follow delta time. Current implementation adds constant value to their position on every frames.
 ### Fri
 
      Liked
