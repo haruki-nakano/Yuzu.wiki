@@ -97,4 +97,4 @@
 
 ### Not yet
 * Wall collision check
-  * This is first time to use physics engine. I needed the time to study.
+  * This is first time for me to use physics engine. I needed the time to study.
