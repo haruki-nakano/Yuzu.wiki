@@ -83,4 +83,18 @@
 
 ## 3. Week Review
 
-  Did you accomplish your goals for the week?  Why or why not?
+### Accomplished
+* Implement title scene without arts.
+* Build simple rectangle stage
+* A player can move around the stage
+* Control scheme for a player
+  * Shot
+  * Move
+* Synchronize each players moving
+  * It still looks good
+* Decided character and world art design
+  * Rubber duck
+
+### Not yet
+* Wall collision check
+  * This is first time to use physics engine. I needed the time to study.
