@@ -55,16 +55,17 @@
 ### Thu
 
      Liked
-      - something you really liked
+      - Enjoyed playing smash bros at Game Night
 
      Learned
-     - things you have learned
+     - I learned that the performance of iOS simulator is bad.
+       I thought I should check performance issue on actual devices.
 
      Lacked
-     things that you have been doing, but you think you could have done better
+     Better core battle idea
 
      Longed for
-     something you desired or wished for
+     I want to fix players moving speed to follow delta time. Current implementation adds constant value to their position on every frames.
 ### Fri
 
      Liked
