@@ -12,7 +12,7 @@ The world has isometric tiled map like this.
 <img src="isometric-tiled-map.png" width="240px">
 <img src="isometric-tiled-map2.jpg" width="240px">
 
-A duck moves vertical and horizontal direction by swipe. When you keep touching screen, it keeps moving to swipe direction.
+A duck moves vertical and horizontal direction by swipe. While you keep touching screen, it keeps moving to swipe direction.
 
 The world contains ducks, stage obstacles and power up items.
 
