@@ -87,7 +87,7 @@ No level in the game. But we can build characters up.
 ### Week 3 (7/27 - 7/31/2015)
 * Prepare assets and add animations
 * Put some items on the stage
-* Add some different characters (this feature will depend on the progress)
+* Add some different characters and shots (this feature will depend on the progress)
 
 ### Week 4 (8/3 - 8/7/2015) - _finishing core gameplay_
 * Refine images and animations
