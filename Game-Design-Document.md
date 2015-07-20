@@ -14,7 +14,8 @@ The world has isometric tiled map like this.
 
 A duck moves vertical and horizontal direction by swipe. While you keep touching screen, it keeps moving to swipe direction.
 
-The world contains ducks, stage obstacles and power up items.
+The world contains ducks, stage obstacles and power up(or down) items.
+Stage tiles affect the playing, e.g. if the duck is in the water tile, then other duck on the grass tile cannot check where it is.
 
 The angle of the water gun follows duck's direction. If they move to left, the gun turns left.
 
@@ -44,7 +45,7 @@ No level in the game. But we can build characters up.
 * Swipe based controls
   * Swipe anywhere on the screen to move.
   * Tap to shot
-* Not included in core game play
+* Advanced features(Not included in core game play)
   * Tap a button on the game to use characters skill 
   * Double finger swipe to zoom the map
 
@@ -55,12 +56,12 @@ No level in the game. But we can build characters up.
   * Player/Stage Select
   * Gameplay
 * Nodes/Sprites
-  * Entity (abstract superclass)
+  * Entity 
     * Player
-  * WorldObject (abstract superclass)
+    * Bullet
+  * WorldObject 
     * Stage
     * Item
-    * Bullet
 * NetworkUtils
   * NetworkManager
   * JSONPacker
@@ -75,8 +76,10 @@ No level in the game. But we can build characters up.
 * Prepare the lobby to matching
 
 ### Week 2 (7/20 - 7/24/2015) - _finishing a playable build_
-* Sync 2 players moving
+* Keep implement build simple stage
+  * Wall collision check
 * Implement simple shot and collision detection
+  * Decide how to implement
 
 ### Week 3 (7/27 - 7/31/2015)
 * Prepare assets and add animations
