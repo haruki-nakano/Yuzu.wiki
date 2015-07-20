@@ -86,6 +86,10 @@ No level in the game. But we can build characters up.
 
 ### Week 3 (7/27 - 7/31/2015)
 * Prepare assets and add animations
+  * When a bullet hits
+  * Ducks
+  * Shots
+  * When a duck dives into the water tile 
 * Put some items on the stage
 * Add some different characters and kind of shots (this feature will depend on the progress)
 
