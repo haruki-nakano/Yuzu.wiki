@@ -90,6 +90,7 @@ No level in the game. But we can build characters up.
 * Add some different characters and kind of shots (this feature will depend on the progress)
 
 ### Week 4 (8/3 - 8/7/2015) - _finishing core gameplay_
+* Support multi resolutions problem
 * Refine images and animations
 * Refine control scheme
 * Improve network issues
