@@ -80,6 +80,7 @@ No level in the game. But we can build characters up.
   * Wall collision check
 * Implement simple shot and collision detection
   * Decide how to focus to the opponent
+* Add hit points and time limit view on the screen
 * Add the state in the water
   * A duck in the water never see from the grass
 
