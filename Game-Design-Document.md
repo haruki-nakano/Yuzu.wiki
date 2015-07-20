@@ -76,14 +76,17 @@ No level in the game. But we can build characters up.
 * Prepare the lobby to matching
 
 ### Week 2 (7/20 - 7/24/2015) - _finishing a playable build_
-* Keep implement build simple stage
+* Keep going to build simple stage
   * Wall collision check
 * Implement simple shot and collision detection
-  * Decide how to implement
+  * Decide how to focus to the opponent
+* Add the state in the water
+  * A duck in the water never see from the grass
 
 ### Week 3 (7/27 - 7/31/2015)
 * Prepare assets and add animations
 * Put some items on the stage
+* Add some different characters (this item will depend on the progress)
 
 ### Week 4 (8/3 - 8/7/2015) - _finishing core gameplay_
 * Refine images and animations
@@ -95,6 +98,5 @@ No level in the game. But we can build characters up.
 * Adjust the game balance
 * Determine what other polish is needed
 * Continue to refine animations, assets, and game balance
-* Integrate analytics
 * Screenshots
 * Write game description for App store
