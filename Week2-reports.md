@@ -15,10 +15,13 @@
      - Implement hit test. It became more playable.
 
      Learned
-     - It's difficult to use physics engine. Today I faced the bug probably in the physics library and after all, I couldn't find why happen it.
+     - It's difficult to use physics engine.
+       Today I faced the bug probably in the physics library and after all,
+       I couldn't find why happen it.
 
      Longed for
-     - I ordered some assets to my Japanese friends. I learned it's hard to tell other people what I really want
+     - I ordered some assets to my Japanese friends.
+       I learned it's hard to tell other people what I really want
 ### Tue
 
      Liked
