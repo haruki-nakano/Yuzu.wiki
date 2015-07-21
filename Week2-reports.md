@@ -27,16 +27,17 @@
 ### Tue
 
      Liked
-     - 
+     - Finish to create playable version!
 
      Learned
-     - 
+     - Current game play sometime happens just tapping in each shot range. I have to change it by adding something
 
      Lacked
-     - 
+     - I needed strong stomach
 
      Longed for
-     - 
+     - water state. I want to add strategic something
+
 ###  Wed
 
      Liked
