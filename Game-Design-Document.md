@@ -81,8 +81,10 @@ No level in the game. But we can build characters up.
 * Implement simple shot and collision detection
   * Decide how to focus to the opponent
 * Add hit points and time limit view on the screen
+* Support diagonal moving
 * Add the state in the water
-  * A duck in the water never see from the grass
+  * A duck in the water never see from the grass and speed up
+  * In water state, it cannot shot any bullets
 
 ### Week 3 (7/27 - 7/31/2015)
 * Prepare assets and add animations
