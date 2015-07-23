@@ -41,16 +41,20 @@
 ###  Wed
 
      Liked
-     - 
+     - Water state works good.
+       Add some option flags in Constant.h to switch the control way.
+       It's useful to check what's the best scheme.
 
      Learned
-     - 
+     - "Support multi-tap" means that support not only two, but also 3-5 fingers.
 
      Lacked
-     - 
+     - How to decide a winner. Although current battle rule looks good,
+       but in that mode, just fighting tapping skill, no strategy.
 
      Longed for
      - 
+
 ### Thu
 
      Liked
