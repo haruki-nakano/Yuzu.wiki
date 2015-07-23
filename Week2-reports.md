@@ -53,7 +53,7 @@
        but in that mode, just fighting tapping skill, no strategy.
 
      Longed for
-     - 
+     - I'll change the game rule, e.g. CTF(capture the flag)
 
 ### Thu
 
