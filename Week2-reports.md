@@ -56,18 +56,15 @@
      - I'll change the game rule, e.g. CTF(capture the flag)
 
 ### Thu
-
-     Liked
-     - 
-
      Learned
-     - 
+     - I got used to use cocos physics engine.
 
      Lacked
-     - 
+     - I felt todays guest speakers English is easier to understand than before.
+       But I still had hard time.
 
      Longed for
-     - 
+     - I thought it's time to refactoring
 ### Fri
 
 
