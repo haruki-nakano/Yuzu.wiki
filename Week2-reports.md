@@ -66,20 +66,21 @@
      Longed for
      - I thought it's time to refactoring
 ### Fri
-
-
-     Liked
-     - 
-
-     Learned
-     - 
-
      Lacked
-     - 
+     - items synchronization.
+       When both of players got same item at same time, what should be happen?
+       In each players view, it probably looks that opponent got item after them due to the delay. 
 
      Longed for
-     - 
+     - A wall on the stage to run away or hide
 ## 3. Week Review
 
 ### Accomplished
-* 
+* Keep going to build simple stage
+  * Wall collision check
+* Implement simple shot and collision detection
+  * Decide how to focus to the opponent
+* Add hit points
+* Support diagonal moving
+* Add the state in the water
+  * A duck in the water is never found from a duck on the grass
