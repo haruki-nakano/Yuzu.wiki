@@ -69,7 +69,8 @@
      Lacked
      - items synchronization.
        When both of players got same item at same time, what should be happen?
-       In each players view, it probably looks that opponent got item after them due to the delay. 
+       In each players view,
+       it probably looks that opponent got item after them due to the delay. 
 
      Longed for
      - A wall on the stage to run away or hide
