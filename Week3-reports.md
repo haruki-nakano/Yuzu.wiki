@@ -1,5 +1,14 @@
 ## 1. This week's plan
-
+* Add wall on the stage
+* Put some items on the stage
+  1. A egg appears in random interval
+  2. A egg has life points. If egg is broken, a item show up
+  3. If a player touches the item, some effects happen
+* Prepare assets and add animations
+  * Show up messages like "ready go" and "game set" on game start/end
+  * Fade in/out between title and game play
+  * A duck blanks if a bullet hits
+  * Replace shot image
 
 ## 2.  Daily Review
 ###  Mon
