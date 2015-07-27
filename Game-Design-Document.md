@@ -93,6 +93,11 @@ No level in the game. But we can build characters up.
   1. A egg appears in random interval
   2. A egg has life points. If egg is broken, a item show up
   3. If a player touches the item, some effects happen
+    * Heal
+    * Invincible
+    * Super shot
+    * Move fast
+    * Auto focus
 * Prepare assets and add animations
   * Show up messages like "ready go" and "game set" on game start/end
   * Fade in/out between title and game play
