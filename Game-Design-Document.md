@@ -88,20 +88,21 @@ No level in the game. But we can build characters up.
   * In water state, it cannot shot any bullets
 
 ### Week 3 (7/27 - 7/31/2015)
+* Add wall on the stage
+* Put some items on the stage
+  1. A egg appears in random interval
+  2. A egg has life points. If egg is broken, a item show up
+  3. If a player touches the item, some effects happen
 * Prepare assets and add animations
   * Show up messages like "ready go" and "game set" on game start/end
   * Fade in/out between title and game play
-  * When a bullet hits
-  * Ducks
-  * Shots
-  * When a duck dives into the water tile
-* Put some items on the stage
-* Add some different characters and kind of shots (this feature will depend on the progress)
+  * A duck blanks if a bullet hits
+  * Replace shot image
 
 ### Week 4 (8/3 - 8/7/2015) - _finishing core gameplay_
 * Support multi resolutions problem
 * Refine images and animations
-* Refine control scheme
+* Refine the stage
 * Improve network issues
 
 ### Week 5 (8/10 - 8/14/2015) - _finishing the polish_
