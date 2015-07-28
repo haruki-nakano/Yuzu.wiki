@@ -32,7 +32,8 @@
 ### Tue
 
      Liked
-     - 
+     - Added many guns for firing.
+       Each gun looks weak/strong point for other guns.
 
      Learned
      - 
