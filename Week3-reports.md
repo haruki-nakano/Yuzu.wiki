@@ -20,7 +20,7 @@
 
      Liked
      - Finished synchronizing item
-       Fixed network issue
+       Probably fixed network issue
 
      Learned
      - I found that once a player approaches the other player,
