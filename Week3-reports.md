@@ -34,15 +34,13 @@
      Liked
      - Added many guns for firing.
        Each gun looks weak/strong point for other guns.
-
-     Learned
-     - 
+       It makes the game interesting.
 
      Lacked
-     - 
+     - Some bugs are not fixed yet
 
      Longed for
-     - 
+     - Random item on the stage
 
 ###  Wed
 
