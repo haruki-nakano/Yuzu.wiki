@@ -2,7 +2,7 @@
 * Add wall on the stage
 * Put some items on the stage
   1. A egg appears in random interval
-  2. A egg has life points. If egg is broken, a item show up
+  2. A egg has life points. If egg is broken, a item show up from it
   3. If a player touches the item, some effects happen
     * Heal
     * Invincible
