@@ -19,16 +19,14 @@
 ###  Mon
 
      Liked
-     - 
+     - Finished synchronizing item
 
      Learned
-     - 
-
-     Lacked
-     - 
+     - I found that once a player approaches the other player,
+       it often happen that they keep firing
 
      Longed for
-     - 
+     - Add a kind of firing
 
 ### Tue
 
