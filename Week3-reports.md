@@ -12,7 +12,7 @@
 * Prepare assets and add animations
   * Show up messages like "ready go" and "game set" on game start/end
   * Fade in/out between title and game play
-  * A duck blanks if a bullet hits
+  * A duck blinks if a bullet hits
   * Replace shot image
 
 ## 2.  Daily Review
