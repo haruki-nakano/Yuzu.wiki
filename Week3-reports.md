@@ -45,16 +45,17 @@
 ###  Wed
 
      Liked
-     - 
+     - Added firing state. While a character keeps firing,
+       it keeps character's head direction even if moving.
 
      Learned
-     - 
-
-     Lacked
-     - 
+     - How "const" works in C++
+     - Casting
 
      Longed for
-     - 
+     - Someone feels moving speed on the grass is annoying
+       because the speed in the water is fast and apparent difference between water and grass state is small.
+　　　　It's better to add some effect if a character moves in the water
 
 ### Thu
 
