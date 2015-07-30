@@ -69,7 +69,7 @@
 
      Longed for
      - I'm waiting for some assets which ordered to my friends.
-       It's hard to tell what I really want.
+       It's hard to tell what I really want, even if talk with my native language.
 
 ### Fri
 
