@@ -54,7 +54,8 @@
 
      Longed for
      - Someone feels moving speed on the grass is annoying
-       because the speed in the water is fast and apparent difference between water and grass state is small.
+       because the speed in the water is fast
+       and apparent difference between water and grass state is small.
 　　　　It's better to add some effect if a character moves in the water
 
 ### Thu
