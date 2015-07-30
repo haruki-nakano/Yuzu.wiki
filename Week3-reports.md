@@ -61,16 +61,13 @@
 ### Thu
 
      Liked
-     - 
-
-     Learned
-     - 
+     - Finally I succeed to fix the bug that a duck walks though the wall
 
      Lacked
-     - 
+     - Sometime egg disappear on multiplay. It's difficult to reproduce and figure out what's happened.
 
      Longed for
-     - 
+     - I'm waiting for some assets which ordered to my friends.
 
 ### Fri
 
