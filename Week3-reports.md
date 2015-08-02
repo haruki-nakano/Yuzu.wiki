@@ -74,17 +74,24 @@
 ### Fri
 
      Liked
-     - 
+     - In gameplay testing, some people looked excited my game.
 
      Learned
-     - 
-
-     Lacked
-     - 
+     - It depends on play style to understanding how to control a player.
+       In gameplay testing,
+       Someone who plays on iPad with standing was using only one finger
+       because he had to hold iPad by the other hand.
+     - For now, weapons are picked randomly.
+       I found that some weapons combination makes the game prolong.
 
      Longed for
-     - 
+     - Add some feature to prevent the game prolong.
 
 ## 3. Week Review
 
 ### Accomplished
+* Add wall on the stage
+* Put some items on the stage
+* Prepare assets and add animations
+  * Fade in/out between title and game play
+  * A duck blinks if a bullet hits
