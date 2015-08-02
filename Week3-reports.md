@@ -96,7 +96,7 @@
 * Put some items on the stage
 * Adjust the game balance
   * Network problem
-  * hit detection
+  * Hit detection
   * Do not allow firing in too small interval
 * Prepare assets and add animations
   * duck images
