@@ -90,8 +90,11 @@
 ## 3. Week Review
 
 ### Accomplished
+* Add the type of water gun
+  * It makes the game interesting 
 * Add wall on the stage
 * Put some items on the stage
 * Prepare assets and add animations
+  * duck images
   * Fade in/out between title and game play
   * A duck blinks if a bullet hits
