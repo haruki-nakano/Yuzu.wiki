@@ -94,6 +94,10 @@
   * It makes the game interesting 
 * Add wall on the stage
 * Put some items on the stage
+* Adjust the game balance
+  * Network problem
+  * hit detection
+  * Do not allow firing in too small interval
 * Prepare assets and add animations
   * duck images
   * Fade in/out between title and game play
