@@ -1,6 +1,7 @@
 ## 1. This week's plan
 
-
+* Finishing core game play
+  * Tasks are listed on github issue page
 
 ## 2.  Daily Review
 ###  Mon
