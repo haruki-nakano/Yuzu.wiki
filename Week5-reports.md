@@ -24,7 +24,7 @@
        Invincible state looks good.
 
      Learned
-     - 
+     - NOW IS CRUNCH TIME
 
      Lacked
      - 
