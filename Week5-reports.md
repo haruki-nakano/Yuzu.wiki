@@ -20,14 +20,18 @@
 ### Tue
 
      Liked
-     - 
+     - I got funny title image from my friend.
+       Invincible state looks good.
 
      Learned
      - 
+
      Lacked
      - 
+
      Longed for
-     - 
+     - I feel some long distance weapons are weak.
+       I'll create the stage fits for it.
 
 ###  Wed
 
