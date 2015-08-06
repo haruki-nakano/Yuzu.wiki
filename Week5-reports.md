@@ -36,14 +36,18 @@
 ###  Wed
 
      Liked
-     - 
+     - Added game over dialog
 
      Learned
-     - 
+     - It is difficult to deal with invitation.
+       It is possible to be sent any time.
+
      Lacked
      - 
+
      Longed for
-     - 
+     - Removing bugs about network
+
 ### Thu
 
      Liked
