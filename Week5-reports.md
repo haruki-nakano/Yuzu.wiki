@@ -50,15 +50,10 @@
 
 ### Thu
 
-     Liked
-     - 
-
-     Learned
-     - 
-     Lacked
-     - 
      Longed for
-     - 
+     - I really hope to be improved VS modes connection.
+       I think it effects UX very much though, it seems so difficult to resolve..
+ 
 
 ### Fri
 
